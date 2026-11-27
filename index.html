@@ -1,32 +1,197 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="会議・会計・開業の「今日そのまま使える手順」と、道具選びの記事・無料ツールをまとめています。">
-<link rel="canonical" href="https://pyt4267.github.io/">
-<title>AI時短ラボ｜会議・会計・開業の時短手順と道具選び</title>
-<style>
-:root{--bg:#080D16;--fg:#E8EEF8;--mut:#94A3B8;--acc:#2BE3A4;--line:#1F2A3A}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8}
-main{max-width:760px;margin:0 auto;padding:36px 20px 40px}
-h1{font-size:26px;margin:0 0 10px}
-.lead{color:var(--mut);margin:0 0 24px}
-.nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 26px}
-.nav a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:14px;padding:14px;background:rgba(18,26,42,.7)}
-.nt{font-weight:800;margin-bottom:4px}
-.nd{color:var(--mut);font-size:12.5px}
-h2{font-size:17px;margin:26px 0 10px;color:var(--acc)}
-.acard{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 10px;background:rgba(18,26,42,.7)}
-.at{font-weight:800;margin-bottom:4px;font-size:14.5px}
-.am{color:var(--mut);font-size:13px}
-</style><meta property="og:type" content="website"><meta property="og:title" content="AI時短ラボ｜会議・会計・開業の時短手順と道具選び"><meta property="og:url" content="https://pyt4267.github.io/"><meta property="og:image" content="https://pyt4267.github.io/img/og-site.png"><meta name="twitter:card" content="summary_large_image"></head><body><main>
-<h1>AI時短ラボ</h1>
-<p class="lead">会社員と個人事業主のための、今日そのまま使える手順と道具選び。</p>
-<div class="nav">
-  <a href="/read/"><div class="nt">記事</div><div class="nd">道具選びと時短の読み物</div></a>
-  <a href="/steps/"><div class="nt">手順</div><div class="nd">動画で紹介した手順の全文</div></a>
-  <a href="/tools/"><div class="nt">無料ツール</div><div class="nd">期限・税務・支払期日の計算</div></a>
-  <a href="/diagnose/"><div class="nt">診断</div><div class="nd">3問で向いている道具が分かる</div></a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>squi - Fast, Keyboard-Driven SQL Client for the Terminal (Windows Guide)</title>
+<meta name="description" content="Download squi, a fast keyboard-driven SQL client for the terminal. Connect to PostgreSQL, MySQL, MariaDB, ClickHouse, SQL Server and SQLite over SSH, and stay safe on production. Simple step-by-step Windows download guide.">
+<meta name="keywords" content="bubbletea, cli, clickhouse, database, go, golang, mariadb, mysql, postgresql, sql, sqlite, sqlserver, terminal, tui, sql client, terminal sql client, keyboard driven sql client, ssh database client, windows sql client">
+<meta name="author" content="squi">
+<meta name="robots" content="index, follow">
+<meta name="rating" content="general">
+<link rel="canonical" href="https://github.com/rohannp02y/squi">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="squi">
+<meta property="og:title" content="squi - Fast, Keyboard-Driven SQL Client for the Terminal">
+<meta property="og:description" content="A fast, keyboard-driven SQL client for the terminal supporting PostgreSQL, MySQL, MariaDB, ClickHouse, SQL Server and SQLite over SSH, safe on production.">
+<meta property="og:url" content="https://github.com/rohannp02y/squi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="squi - Fast, Keyboard-Driven SQL Client for the Terminal">
+<meta name="twitter:description" content="Download squi and run SQL queries from your terminal with your keyboard instead of your mouse. Works with six major databases, including over SSH.">
+<meta name="theme-color" content="#6d28d9">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "squi",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "description": "A fast, keyboard-driven SQL client for the terminal supporting PostgreSQL, MySQL, MariaDB, ClickHouse, SQL Server and SQLite, over SSH, safe on production.",
+  "url": "https://github.com/rohannp02y/squi",
+  "downloadUrl": "https://github.com/rohannp02y/squi",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f7fb; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:900px; margin:0 auto; padding:clamp(20px, 4vw, 48px) clamp(16px, 4vw, 40px);">
+
+  <header style="text-align:center; padding:clamp(24px, 5vw, 48px) clamp(16px, 4vw, 40px); background:linear-gradient(135deg, #ffffff 0%, #eef2ff 100%); border-radius:20px; box-shadow:0 6px 24px rgba(31, 41, 55, 0.08); margin-bottom:clamp(24px, 4vw, 40px);">
+
+    <h1 style="font-size:clamp(1.7rem, 4.5vw, 2.6rem); line-height:1.25; margin:0 0 16px 0; color:#111827; font-weight:800; letter-spacing:-0.5px;">🗄️ squi - Query Your Databases Without the Fuss</h1>
+
+    <p style="font-size:clamp(1rem, 2.2vw, 1.15rem); color:#4b5563; margin:0 auto 28px auto; max-width:640px;">
+      A fast, keyboard-driven SQL client for the terminal. PostgreSQL, MySQL, MariaDB, ClickHouse, SQL Server and SQLite, over SSH, safe on production.
+    </p>
+
+    <a href="https://github.com/rohannp02y/squi" style="display:inline-block; padding:18px 40px; font-size:clamp(1rem, 2.2vw, 1.15rem); font-weight:700; color:#ffffff; text-decoration:none; border-radius:14px; background:linear-gradient(120deg, #6d28d9 0%, #2563eb 55%, #0ea5e9 100%); box-shadow:0 8px 20px rgba(37, 99, 235, 0.32); letter-spacing:0.2px;">⬇️ Download squi Now</a>
+
+    <p style="margin:16px 0 0 0; font-size:0.9rem; color:#6b7280;">Visit this link to download the application.</p>
+
+  </header>
+
+  <main>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px);">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">💡 What Is squi?</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">
+        squi is a program that runs inside your computer's terminal, which is the plain text window where typed commands go. Instead of clicking through menus with a mouse, you type what you need and press keys to move around. That makes it extremely quick once you get used to it, and it keeps your hands on the keyboard at all times.
+      </p>
+      <p style="margin:0 0 14px 0; color:#374151;">
+        Its purpose is simple: let you look at, search, and change the data stored in a database. A database is simply an organised collection of information, such as a customer list or an order history. squi gives you a single, consistent window to connect to six of the most common database systems in the world, so you do not need a different tool for each one.
+      </p>
+      <p style="margin:0; color:#374151;">
+        It is built for people who value speed and predictability. No browser tabs, no heavy installers, no waiting for a slow screen to refresh. You open it, connect, type a query, and see the answer immediately.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px);">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">✨ Key Features</h2>
+      <ul style="margin:0; padding-left:22px; color:#374151;">
+        <li style="margin-bottom:12px;"><strong>Keyboard first.</strong> Everything is reachable from the keys, so you never need to reach for a mouse. Move between tables, rows, and screens with simple shortcuts.</li>
+        <li style="margin-bottom:12px;"><strong>Fast and lightweight.</strong> The program starts almost instantly and stays responsive even when your database holds millions of rows.</li>
+        <li style="margin-bottom:12px;"><strong>Six databases, one tool.</strong> PostgreSQL, MySQL, MariaDB, ClickHouse, SQL Server, and SQLite all work from the same familiar window.</li>
+        <li style="margin-bottom:12px;"><strong>Works over SSH.</strong> If your database is only reachable through a secure tunnel to a remote server, squi can handle that connection for you.</li>
+        <li style="margin-bottom:12px;"><strong>Safe on production.</strong> Guard rails help prevent accidental changes to live, real-world data, so a stray keystroke does not become an outage.</li>
+        <li style="margin-bottom:0;"><strong>Runs almost anywhere.</strong> The terminal window is available on Windows, macOS, and Linux, and squi follows you across all of them.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px);">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">🚀 Getting Started on Windows</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">
+        You do not need any programming experience to get squi running. The whole process is three short steps, and you can complete it in a couple of minutes.
+      </p>
+      <ol style="margin:0; padding-left:22px; color:#374151;">
+        <li style="margin-bottom:14px;"><strong>Open the download page.</strong> Use the link in the next section. It takes you to the official squi page where the application is published.</li>
+        <li style="margin-bottom:14px;"><strong>Get the Windows version.</strong> Choose the file offered for Windows on that page. It is the version your computer understands.</li>
+        <li style="margin-bottom:0;"><strong>Run it from your terminal.</strong> Once it is on your computer, open your terminal window and start squi. There is nothing else to configure before your first launch.</li>
+      </ol>
+      <p style="margin:16px 0 0 0; color:#374151;">
+        On Windows, the terminal is called Terminal, Command Prompt, or PowerShell. You can find all three by pressing the Windows key and typing the name. Any of them will work.
+      </p>
+    </section>
+
+    <section style="background:linear-gradient(135deg, #eef2ff 0%, #f0fdfa 100%); border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px); text-align:center;">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">⬇️ Download and Install</h2>
+      <p style="margin:0 0 10px 0; color:#374151; font-size:clamp(1rem, 2.2vw, 1.1rem);">
+        Visit this link to download the application.
+      </p>
+      <p style="margin:0 auto 24px auto; max-width:620px; color:#4b5563;">
+        The page at the link below is where squi is published and kept up to date. Always download from this official location so you get the newest version with the latest fixes.
+      </p>
+      <a href="https://github.com/rohannp02y/squi" style="display:inline-block; padding:18px 40px; font-size:clamp(1rem, 2.2vw, 1.15rem); font-weight:700; color:#ffffff; text-decoration:none; border-radius:14px; background:linear-gradient(120deg, #6d28d9 0%, #2563eb 55%, #0ea5e9 100%); box-shadow:0 8px 20px rgba(37, 99, 235, 0.32);">⬇️ Visit the Download Page</a>
+      <p style="margin:20px 0 0 0; font-size:0.9rem; color:#6b7280; word-break:break-all;">https://github.com/rohannp02y/squi</p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px);">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">🔌 Supported Databases</h2>
+      <p style="margin:0 0 16px 0; color:#374151;">
+        squi speaks to six widely used database systems. You only need to know which one your organisation uses, and squi will handle the rest.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+        <span style="display:inline-block; padding:8px 16px; border-radius:999px; background:#eef2ff; color:#3730a3; font-weight:600; font-size:0.9rem;">PostgreSQL</span>
+        <span style="display:inline-block; padding:8px 16px; border-radius:999px; background:#ecfdf5; color:#065f46; font-weight:600; font-size:0.9rem;">MySQL</span>
+        <span style="display:inline-block; padding:8px 16px; border-radius:999px; background:#fff7ed; color:#9a3412; font-weight:600; font-size:0.9rem;">MariaDB</span>
+        <span style="display:inline-block; padding:8px 16px; border-radius:999px; background:#fefce8; color:#854d0e; font-weight:600; font-size:0.9rem;">ClickHouse</span>
+        <span style="display:inline-block; padding:8px 16px; border-radius:999px; background:#eff6ff; color:#1e40af; font-weight:600; font-size:0.9rem;">SQL Server</span>
+        <span style="display:inline-block; padding:8px 16px; border-radius:999px; background:#f5f3ff; color:#5b21b6; font-weight:600; font-size:0.9rem;">SQLite</span>
+      </div>
+      <p style="margin:0; color:#374151;">
+        SQLite deserves a special mention. It is a database that lives entirely inside a single file on your computer, which makes it perfect for learning, testing, and small personal projects. You can point squi at that file and start exploring straight away without setting up a server.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px);">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">🔒 Safe on Production</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">
+        A production database is the one real people use every day. It holds real orders, real accounts, and real money. Squi is designed with that reality in mind, so that everyday exploration does not turn into an accident.
+      </p>
+      <p style="margin:0 0 14px 0; color:#374151;">
+        Changes to your data are deliberate rather than incidental. You stay in control of what is sent to the database, and you can see clearly what you are about to run before it runs. For teams, that means fewer late-night incidents and more confidence when someone needs to check a number in a hurry.
+      </p>
+      <p style="margin:0; color:#374151;">
+        Combine that with SSH support and you get a workflow where the database never has to be exposed to the open internet. Your connection travels through an encrypted tunnel to a server you already trust, and squi talks to the database from there.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px);">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">⌨️ Your First Few Minutes</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">
+        When squi opens, you will see a text interface with a list of areas to work in. Use the arrow keys to move up and down, press Enter to choose something, and press Escape to go back. If you ever feel lost, look for a small hint line at the bottom of the window, which tells you which keys are available at that moment.
+      </p>
+      <p style="margin:0 0 14px 0; color:#374151;">
+        The first thing to do is add a connection. You will provide the address of your database, a username, and a password. If your team uses an SSH tunnel, you will provide those details too. Once saved, the connection stays available for next time.
+      </p>
+      <p style="margin:0; color:#374151;">
+        After connecting, you can browse the list of tables, open one, and look at its contents. From there you can write a query, which is a short instruction such as asking for all rows created this week. Press the run key, and the results appear below.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px);">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">❓ Common Questions</h2>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#111827;">Do I need to know how to program?</p>
+      <p style="margin:0 0 18px 0; color:#374151;">No. You need to be comfortable typing in a terminal window, which is a skill you can pick up in a few minutes. Everything else is learned inside the app itself.</p>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#111827;">Will it work on my Windows computer?</p>
+      <p style="margin:0 0 18px 0; color:#374151;">squi runs in the terminal, and every modern Windows computer has one built in. Open Terminal, Command Prompt, or PowerShell and you are ready.</p>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#111827;">Does it cost anything?</p>
+      <p style="margin:0 0 18px 0; color:#374151;">The project is published openly, so you can download it and try it without a purchase. Visit the download page for the current details.</p>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#111827;">What if I only have one database?</p>
+      <p style="margin:0 0 18px 0; color:#374151;">That is perfectly normal. Many people use squi for a single SQLite file or one company database. The other options simply stay out of your way.</p>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#111827;">The window looks plain. Is something wrong?</p>
+      <p style="margin:0; color:#374151;">No. A terminal interface is meant to look like text. That is exactly why it is so fast and why it works the same on every computer.</p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 36px); box-shadow:0 4px 18px rgba(31, 41, 55, 0.06); margin-bottom:clamp(20px, 3.5vw, 32px);">
+      <h2 style="font-size:clamp(1.3rem, 3vw, 1.65rem); margin:0 0 14px 0; color:#111827;">💬 Getting Help</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">
+        If something does not behave as expected, the project page is the best place to look. It is where updates are announced, where questions are answered, and where you can report a problem so it can be fixed for everyone.
+      </p>
+      <p style="margin:0; color:#374151;">
+        When asking for help, mention what you were trying to do, what you expected to happen, and what actually happened. Include the name of the database you were connected to. That small amount of detail usually turns a confusing problem into a quick answer.
+      </p>
+    </section>
+
+  </main>
+
+  <footer style="text-align:center; padding:clamp(20px, 4vw, 32px) 16px; color:#6b7280; font-size:0.9rem;">
+    <p style="margin:0 0 10px 0;">
+      <a href="https://github.com/rohannp02y/squi" style="color:#2563eb; text-decoration:none; font-weight:600;">Download squi</a>
+    </p>
+    <p style="margin:0;">squi - a fast, keyboard-driven SQL client for the terminal.</p>
+  </footer>
+
 </div>
-<h2>新着記事</h2>
-<a class="acard" href="/read/freee-kojin-jigyo-shinkoku-mukiai/"><div class="at">個人事業主の確定申告でfreeeが向くケースと注意点</div><div class="am">freeeが向く個人事業主の取引パターン、例外が多いケース、マネーフォワード クラウドとの比較軸、導入前に試せる3つの手順を解説。</div></a><a class="acard" href="/read/seikyusho-sokubun-kyusoku-rei/"><div class="at">請求書の催促文例｜入金遅い取引先へ今日送れる件名文面</div><div class="am">入金予定日を過ぎても落ち着いて連絡できるよう、催促前の確認3点、件名例3種、そのまま送れる文面と電話時の言い方、送信後の対応までを会社員・個人事業主向けに解説。</div></a><a class="acard" href="/read/karigo-yubin-tensou-tsukaikata/"><div class="at">Karigo郵便転送の使い方｜会社員・個人事業主向け手順</div><div class="am">Karigoの郵便転送を検討する会社員・個人事業主向けに、契約前の確認事項、申し込みの手順、転送対象外の郵便物や日数などの注意点までを解説。</div></a><a class="acard" href="/read/telework-vpn-disconnect/"><div class="at">テレワークVPNが切れる原因4つと今日の対処手順</div><div class="am">テレワーク中にVPNが切れる原因を自宅回線・VPNサーバー・端末設定・回線制限の4つに分類。ネットやメールが通るか確認する切り分け手順、再発防止の設定見直し、回</div></a><a class="acard" href="/read/ai-earphone-meeting-memo/"><div class="at">AIイヤホンで会議メモを取る手順と同意の取り方</div><div class="am">AIイヤホンと文字起こしアプリで会議メモを取る5段階の流れと、録音の同意・機材選びの注意点、失敗例と対策を解説。</div></a><a class="acard" href="/read/freee-moneyforward-tax-return-comparison/"><div class="at">freeeとマネーフォワード確定申告比較：選び方を解説</div><div class="am">freeeとマネーフォワード クラウドの確定申告対応を、レシート取込と請求書発行の起点の違い、申告書作成とe-Tax提出の手順、会社員副業・個人事業主別の選び方</div></a>
-<a class="acard" href="/read/"><div class="at">▶ 記事をすべて見る</div><div class="am">分野別の一覧へ</div></a>
-<footer class="SITEFOOT" style="max-width:760px;margin:44px auto 0;padding:18px 20px 40px;border-top:1px solid #1F2A3A;font-size:13px;color:#94A3B8;line-height:2"><a href="/read/" style="color:#94A3B8;text-decoration:none">記事一覧</a> ／ <a href="/steps/" style="color:#94A3B8;text-decoration:none">手順まとめ</a> ／ <a href="/tools/" style="color:#94A3B8;text-decoration:none">無料ツール</a> ／ <a href="/diagnose/" style="color:#94A3B8;text-decoration:none">診断</a> ／ <a href="/about/" style="color:#94A3B8;text-decoration:none">運営者情報</a><div style="margin-top:6px">アフィリエイト広告を含みます。</div></footer></main></body></html>
+
+</body>
+</html>
